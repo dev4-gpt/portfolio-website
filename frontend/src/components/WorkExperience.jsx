@@ -2,52 +2,9 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Briefcase } from 'lucide-react';
 
-const experiences = [
-  {
-    company: 'SymphonyAI',
-    role: 'Data Scientist Intern',
-    location: 'Bengaluru, India',
-    period: 'Jan 2024 – Jul 2024',
-    achievements: [
-      'EDA and time-series analysis on multivariate sensor data → +4% product throughput',
-      'Predictive maintenance models (TensorFlow, Scikit-learn) → -25% unplanned downtime, +3% energy efficiency',
-      'YOLOv7 asset classification → +30% accuracy, -25% false positives in anomaly detection',
-    ],
-  },
-  {
-    company: 'Biocube Matrics / Bioqube.ai',
-    role: 'AI Intern',
-    location: 'Delhi NCR, India',
-    period: 'Jul 2023 – Aug 2023',
-    achievements: [
-      'YOLOv7 real-time violence detection system → 75% accuracy',
-      'Large-scale video data pipelines processing 500,000+ hours → +20% model accuracy, -30% false positives',
-      'FastAPI REST services deployment → -40% system response time',
-    ],
-  },
-  {
-    company: 'National University of Singapore',
-    role: 'Research Assistant',
-    location: 'Singapore',
-    period: 'Jun 2023 – Jul 2023',
-    achievements: [
-      'Conv-LSTM and Bi-LSTM models for pose estimation → 95% accuracy, -30% response time',
-      'Dataset quality improvements → +15% prediction accuracy',
-      'Deep learning architecture optimization → -20% false positives',
-    ],
-  },
-  {
-    company: 'Research Assistantship',
-    role: 'AI Safety & Proxy-Based Architectures',
-    location: 'Philadelphia, PA',
-    period: 'Present',
-    achievements: [
-      'Researched proxy-based architectures for safety-critical AI systems and surrogate objective impact',
-      'Designed experimental setups measuring failure modes and misalignment risks under distribution shifts',
-      'Empirical robustness analysis; contributed to interpretability and reliability frameworks for high-stakes AI',
-    ],
-  },
-];
+import careerExperience from '../data/careerExperience';
+
+const experiences = careerExperience;
 
 const WorkExperience = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });

@@ -22,7 +22,7 @@ const HomePage = () => {
       <ContactSection />
       
       <footer className="footer">
-        <div>© 2025 Aryaman Singh Dev</div>
+        <div>© 2026 Aryaman Singh Dev</div>
         <div>Built with intention</div>
       </footer>
     </div>

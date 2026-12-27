@@ -44,7 +44,7 @@ const AboutSnapshot = () => {
         <div className="about-left">
           <h2>About me</h2>
           <p className="about-bio">
-            I&apos;m Aryaman Singh Dev — an AI engineer and builder obsessed with making technology feel alive. From training adversarial models at NYU to shipping AI automation pipelines and immersive 3D web experiences, I live at the edge of what&apos;s technically possible and culturally resonant. Currently pursuing my MS in AI at Penn State — building things that matter, and writing about the ones that will.
+            I&apos;m an applied AI engineer and product builder with an M.S. in Artificial Intelligence from Penn State and a background in Mechatronics. I build agentic systems, AI-powered products, and evaluation pipelines — connecting research, product requirements, and measurable outcomes.
           </p>
           
           <div className="about-contact">
@@ -70,7 +70,7 @@ const AboutSnapshot = () => {
           </div>
           <div className="stat-box">
             <span className="stat-number"><CountUp end={6} /></span>
-            <span className="stat-label">Projects Shipped</span>
+            <span className="stat-label">AI Projects Built</span>
           </div>
         </div>
       </motion.div>

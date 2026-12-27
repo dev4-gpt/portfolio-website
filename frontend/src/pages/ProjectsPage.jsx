@@ -5,18 +5,10 @@ import ProjectFilterBar from '../components/projects/ProjectFilterBar';
 import ProjectCard from '../components/projects/ProjectCard';
 import ParallaxBackground from '../components/projects/ParallaxBackground';
 
+import { selectedProjects } from '../data/selectedProjects';
+
 const projects = [
-  {
-    title: 'Veloce AgenticOS',
-    category: 'AI Infrastructure',
-    description: 'Next-generation AI operating system enabling autonomous agents to discover, authenticate, and execute tools across multiple platforms with semantic discovery and MCP protocol integration.',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995',
-    tags: ['AI Engineering', 'Research'],
-    links: [
-      { label: 'Product Experience', url: 'https://product-experience-five.vercel.app' },
-      { label: 'Landing Page', url: 'https://veloce-agenticos-public.vercel.app/' }
-    ],
-  },
+  ...selectedProjects,
   {
     title: 'AgentOS',
     category: 'AI Infrastructure',
@@ -24,17 +16,6 @@ const projects = [
     image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995',
     tags: ['AI Engineering', 'Research'],
     link: 'https://github.com/dev4-gpt/agentos',
-  },
-  {
-    title: 'ResearchOS',
-    category: 'AI Research Platform',
-    description: 'Self-hosted AI-native research operating system combining agent operations, task ledger (Paperclip), and multi-agent orchestration. Features research repository, Open WebUI cockpit, MCPO tool exposure, Hermes memory experiments, and reproducible benchmark scaffolds for computer-use agent reliability policies.',
-    image: 'https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b0',
-    tags: ['AI Engineering', 'Research', 'Automation'],
-    links: [
-      { label: 'Veloce Research OS', url: 'https://github.com/dev4-gpt/veloce-research-os' },
-      { label: 'ResearchOS', url: 'https://github.com/dev4-gpt/ResearchOS' }
-    ],
   },
   {
     title: 'MarketMind',
@@ -210,7 +191,7 @@ const ProjectsPage = () => {
 
           <div style={{ 
             display: 'grid', 
-            gridTemplateColumns: 'repeat(auto-fill, minmax(400px, 1fr))', 
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 400px), 1fr))', 
             gap: '40px', 
             position: 'relative', 
             zIndex: 1,

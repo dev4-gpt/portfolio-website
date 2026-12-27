@@ -106,7 +106,7 @@ const ParallaxHero = () => {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.8 }}
         >
-          I&apos;m a Penn State MS AI student building at the intersection of deep tech, generative AI, and digital culture
+          M.S. in Artificial Intelligence from Penn State. I build applied AI products, agentic systems, and dependable ML workflows — from research to real-world deployment.
         </motion.p>
       </div>
     </section>

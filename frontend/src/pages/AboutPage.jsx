@@ -3,52 +3,9 @@ import { useInView } from 'react-intersection-observer';
 import { Briefcase } from 'lucide-react';
 import HorizontalSkills from '../components/HorizontalSkills';
 
-const timeline = [
-  {
-    role: 'Data Scientist Intern',
-    company: 'SymphonyAI',
-    location: 'Bengaluru, India',
-    period: 'Jan 2024 – Jul 2024',
-    achievements: [
-      'EDA and time-series analysis on multivariate sensor data → +4% product throughput',
-      'Predictive maintenance models (TensorFlow, Scikit-learn) → -25% unplanned downtime, +3% energy efficiency',
-      'YOLOv7 asset classification → +30% accuracy, -25% false positives in anomaly detection',
-    ],
-  },
-  {
-    role: 'AI Intern',
-    company: 'Biocube Matrics / Bioqube.ai',
-    location: 'Delhi NCR, India',
-    period: 'Jul 2023 – Aug 2023',
-    achievements: [
-      'YOLOv7 real-time violence detection system → 75% accuracy',
-      'Large-scale video data pipelines processing 500,000+ hours → +20% model accuracy, -30% false positives',
-      'FastAPI REST services deployment → -40% system response time',
-    ],
-  },
-  {
-    role: 'Research Assistant',
-    company: 'National University of Singapore',
-    location: 'Singapore',
-    period: 'Jun 2023 – Jul 2023',
-    achievements: [
-      'Conv-LSTM and Bi-LSTM models for pose estimation → 95% accuracy, -30% response time',
-      'Dataset quality improvements → +15% prediction accuracy',
-      'Deep learning architecture optimization → -20% false positives',
-    ],
-  },
-  {
-    role: 'Research Assistant',
-    company: 'AI Safety & Proxy-Based Architectures',
-    location: 'Philadelphia, PA',
-    period: 'Present',
-    achievements: [
-      'Researched proxy-based architectures for safety-critical AI systems and surrogate objective impact',
-      'Designed experimental setups measuring failure modes and misalignment risks under distribution shifts',
-      'Empirical robustness analysis; contributed to interpretability and reliability frameworks for high-stakes AI',
-    ],
-  },
-];
+import careerExperience from '../data/careerExperience';
+
+const timeline = careerExperience;
 
 const techStack = [
   'Python', 'PyTorch', 'TensorFlow', 'LangChain', 'FAISS', 'Docker', 'FastAPI',
@@ -82,13 +39,22 @@ const AboutPage = () => {
           <h1 className="section-title" style={{ fontSize: 'clamp(48px, 8vw, 80px)', marginBottom: '32px' }}>About me</h1>
           <div style={{ fontSize: '18px', lineHeight: '1.8', color: 'rgba(240, 237, 232, 0.8)', maxWidth: '800px' }}>
             <p style={{ marginBottom: '24px' }}>
-              I&apos;m Aryaman Singh Dev — an AI engineer and builder obsessed with making technology feel alive. From training adversarial models at NYU to shipping AI automation pipelines and immersive 3D web experiences, I live at the edge of what&apos;s technically possible and culturally resonant.
+              I&apos;m Aryaman Singh Dev, an applied AI engineer and product builder. My work brings together agentic systems, machine learning research, and end-to-end software development to solve practical problems.
             </p>
             <p>
-              Currently pursuing my MS in AI at Penn State — building things that matter, and writing about the ones that will. My work spans from deep research in AI safety to shipping production ML systems that solve real-world problems.
+              I completed my M.S. in Artificial Intelligence at Penn State in December 2026, building on a background in Mechatronics and Data Science. I&apos;m interested in applied AI, agentic and generative AI, forward-deployed engineering, and AI product development.
             </p>
           </div>
         </motion.div>
+      </section>
+
+      <section className="section-container resume-education">
+        <h2 className="section-title">Education</h2>
+        <div className="education-list">
+          <article><h3>Pennsylvania State University</h3><p>M.S. in Artificial Intelligence · December 2026</p></article>
+          <article><h3>New York University</h3><p>Graduate coursework in Computer Engineering · September 2024 – August 2025</p></article>
+          <article><h3>Manipal Institute of Technology</h3><p>B.Tech. Mechatronics Engineering, minor in Data Science · July 2024</p></article>
+        </div>
       </section>
 
       <HorizontalSkills />
@@ -218,7 +184,7 @@ const AboutPage = () => {
       </section>
 
       <footer className="footer">
-        <div>© 2025 Aryaman Singh Dev</div>
+        <div>© 2026 Aryaman Singh Dev</div>
         <div>Built with intention</div>
       </footer>
     </div>

@@ -10,15 +10,15 @@ const faqs = [
   },
   {
     question: 'What\'s your current focus / what are you building?',
-    answer: 'Currently pursuing my MS in AI at Penn State while working on AI safety research focused on proxy-based architectures and alignment. On the side, I\'m building AI-native tools for automation and creative web experiences. I\'m also actively writing about AI research, product thinking, and the cultural implications of generative AI on Substack and Medium.',
+    answer: 'I completed my M.S. in Artificial Intelligence at Penn State in December 2026. My focus is applied and agentic AI, evaluating reliable ML systems, and building AI-powered products and workflows.',
   },
   {
     question: 'What tools and stack do you use?',
     answer: 'My core stack includes Python (PyTorch, TensorFlow, LangChain), modern web frameworks (React, FastAPI), and MLOps tools (Docker, n8n, AWS/GCP). For computer vision, I work extensively with YOLO and OpenCV. For data work, NumPy, Pandas, and Matplotlib are my go-tos. I believe in using the right tool for the problem — not being dogmatic about tech choices.',
   },
   {
-    question: 'Are you open to collaborations or internships?',
-    answer: 'Yes! I\'m always interested in working on ambitious AI projects, especially in research, product development, or creative applications of ML. I\'m open to internships, research assistantships, and collaborations with teams building the future of AI. If you\'re working on something interesting, let\'s talk.',
+    question: 'Are you open to full-time roles or collaborations?',
+    answer: 'Yes. I am seeking full-time opportunities in applied AI, agentic AI, machine learning, forward-deployed engineering, and AI product or implementation roles. I am also open to research and product collaborations.',
   },
   {
     question: 'Where can I read your writing?',
