@@ -29,45 +29,12 @@ client: Optional[AsyncIOMotorClient] = None
 db = None
 
 if mongo_url and db_name:
-    client = AsyncIOMotorClient(mongo_url)
-    db = client[db_name]
-else:
-    logger.warning(
-        'Missing MONGO_URL or DB_NAME environment variables. Contact API will not be available.'
-    )
-
-# Create the main app without a prefix
-app = FastAPI()
-
-# Create a router with the /api prefix
-api_router = APIRouter(prefix="/api")
-
-from pathlib import Path
-from typing import List, Dict, Any, Optional
-import uuid
-from datetime import datetime, timezone
-
-from pydantic import BaseModel, EmailStr, Field, ConfigDict
-
-ROOT_DIR = Path(__file__).parent
-load_dotenv(ROOT_DIR / '.env')
-
-# Configure logging early
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-)
-logger = logging.getLogger(__name__)
-
-# MongoDB connection
-mongo_url = os.environ.get('MONGO_URL')
-db_name = os.environ.get('DB_NAME')
-client: Optional[AsyncIOMotorClient] = None
-db = None
-
-if mongo_url and db_name:
-    client = AsyncIOMotorClient(mongo_url)
-    db = client[db_name]
+    # An unreachable or deleted database must not stop the whole server starting.
+    try:
+        client = AsyncIOMotorClient(mongo_url)
+        db = client[db_name]
+    except Exception as exc:
+        logger.error('Database setup failed (%s). Contact API will not be available.', type(exc).__name__)
 else:
     logger.warning(
         'Missing MONGO_URL or DB_NAME environment variables. Contact API will not be available.'
@@ -128,7 +95,7 @@ async def create_contact_message(input: ContactMessageCreate) -> ContactMessage:
     contact_dict = input.model_dump()
     contact_obj = ContactMessage(**contact_dict)
     
-    logger.info("Received contact message: %s", contact_dict)
+    logger.info("Received contact message %s", contact_obj.id)
 
     # Convert to dict and serialize datetime to ISO string for MongoDB
     doc = contact_obj.model_dump()
