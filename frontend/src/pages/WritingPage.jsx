@@ -4,6 +4,15 @@ import { useState } from 'react';
 
 const writings = [
   {
+    title: 'How Veloce AgenticOS is put together',
+    platform: 'Medium',
+    date: 'Dec 2026',
+    excerpt: 'One host for context, approval and money, with separate products around it.',
+    image: '/diagrams/veloce.svg',
+    url: 'https://medium.com/@aryamandev.college/how-veloce-agenticos-is-put-together-5515703a0963',
+    category: 'AI',
+  },
+  {
     title: 'How a change you can\'t see took an image classifier from 70% to 0%',
     platform: 'Medium',
     date: 'Dec 2026',
