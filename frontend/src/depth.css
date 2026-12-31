@@ -141,3 +141,17 @@ html { scroll-padding-top: 100px; }
 @media (max-width: 760px) { .career-item { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
 .depth-project-vertical { display: inline-block; margin: -6px 0 16px; padding: 4px 10px; border: 1px solid var(--depth-line); border-radius: 999px; color: var(--depth-accent); font-size: 12px; font-weight: 700; text-decoration: none; }
 .depth-project-vertical:hover { border-color: var(--depth-accent); }
+
+/* Camera journey */
+.journey { position: relative; height: 600vh; background: #100f0d; color: #f3eee4; border-top: 1px solid var(--depth-line); }
+.journey-view { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.journey-canvas { position: absolute; inset: 0; }
+.journey-panel { position: absolute; left: clamp(24px,6vw,96px); right: 24px; bottom: 12vh; max-width: 460px; text-shadow: 0 2px 18px #000; }
+.journey-panel h2 { margin: 0 0 12px; font-size: clamp(38px,6vw,76px); line-height: 1.02; letter-spacing: -.05em; }
+.journey-skip { position: absolute; top: 96px; right: 24px; z-index: 2; background: #100f0dcc; color: #f3eee4; border: 1px solid var(--depth-line); border-radius: 5px; padding: 10px 16px; cursor: pointer; }
+.journey-still { height: auto; }
+.journey-still .journey-view { position: static; height: auto; overflow: visible; display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 32px; padding: 72px clamp(24px,6vw,96px); }
+.journey-still .journey-panel { position: static; }
+.journey-still .journey-panel h2 { font-size: 32px; }
+/* `clip` hides sideways overflow without creating a scroll box, which would break position: sticky. */
+body, .App { overflow-x: clip; overflow-y: visible; }

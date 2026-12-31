@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import ParallaxHero from '../components/ParallaxHero';
+import CameraJourney from '../components/CameraJourney';
 import HorizontalSkills from '../components/HorizontalSkills';
 import AboutSnapshot from '../components/AboutSnapshot';
 import WorkExperience from '../components/WorkExperience';
@@ -30,6 +31,7 @@ const HomePage = () => {
     <main className="home-page depth-home">
       {!reduced && <motion.div className="depth-progress" style={{ scaleX: scrollYProgress }} aria-hidden="true" />}
       <ParallaxHero />
+      <CameraJourney />
       <DepthChapter tone="projects"><FeaturedProjects /></DepthChapter>
       <DepthChapter tone="experience"><WorkExperience /></DepthChapter>
       <DepthChapter tone="skills"><HorizontalSkills /><AboutSnapshot /></DepthChapter>
