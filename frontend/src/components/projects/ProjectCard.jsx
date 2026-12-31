@@ -15,7 +15,7 @@ const ProjectCard = ({ project, index, parallaxY }) => {
             <a
               key={link.url}
               href={link.url}
-              target="_blank"
+              target={link.url.startsWith('/') ? undefined : '_blank'}
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
               style={{ color: '#C9A96E', fontWeight: '600', textDecoration: 'none' }}

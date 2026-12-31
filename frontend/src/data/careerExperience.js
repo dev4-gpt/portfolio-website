@@ -1,9 +1,18 @@
 const careerExperience = [
   {
+    "company": "Bradford White",
+    "role": "AI Consultancy Capstone",
+    "location": "Penn State",
+    "period": "Capstone",
+    "achievements": [
+      "Developed an AI risk and governance framework covering model risk management and responsible deployment."
+    ]
+  },
+  {
     "company": "Pennsylvania State University",
     "role": "Graduate Research Assistant — AI Safety & Alignment",
     "location": "Malvern, PA",
-    "period": "Aug 2025 – Present",
+    "period": "Aug 2025 – Dec 2026",
     "achievements": [
       "Built PyTorch evaluation pipelines for cross-modal vision-language model safety, with held-out adversarial tests and benign false-refusal checks.",
       "Designed evaluations where safety improvements in one modality cannot conceal regressions in another. Research in progress."

@@ -41,9 +41,7 @@ const ContactSection = () => {
           console.warn('Failed to read error body', err);
         }
         console.error('Contact API error', response.status, response.statusText, body);
-        throw new Error(
-          body || response.statusText || 'Failed to deliver your message. Please try again.'
-        );
+        throw new Error('Your message could not be sent. Please reach me on LinkedIn instead.');
       }
 
       setStatus({
@@ -79,7 +77,6 @@ const ContactSection = () => {
     { icon: FileText, url: 'https://substack.com/@aryamandev' },
     { icon: FileText, url: 'https://medium.com/@aryamandev.college' },
     { icon: Github, url: 'https://github.com/dev4-gpt' },
-    { icon: Github, url: 'https://github.com/dev-aryaman' },
   ];
 
   return (

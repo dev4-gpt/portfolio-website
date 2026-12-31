@@ -26,7 +26,9 @@ const ProjectCard = ({ project }) => {
       <div className="project-content">
         <h3 className="project-title">{project.title}</h3>
         <p className="project-description">{project.description}</p>
-        {project.links?.[0] && <a className="featured-project-link" href={project.links[0].url} target="_blank" rel="noopener noreferrer">{project.links[0].label} <ArrowRight size={15} aria-hidden="true" /></a>}
+        {project.links?.[0] && (project.links[0].url.startsWith('/')
+          ? <Link className="featured-project-link" to={project.links[0].url}>{project.links[0].label} <ArrowRight size={15} aria-hidden="true" /></Link>
+          : <a className="featured-project-link" href={project.links[0].url} target="_blank" rel="noopener noreferrer">{project.links[0].label} <ArrowRight size={15} aria-hidden="true" /></a>)}
       </div>
     </motion.div>
   );
