@@ -13,7 +13,7 @@ export const verticals = [
     id: 'forge', name: 'Forge', stage: 'Prototypes',
     summary: 'Agent-built tools and optimizers that are scored by code, not by the agents that propose them.',
     working: [
-      'TokenForge: six agents propose llama2.c kernels; an independent harness gave 7.82× geometric-mean throughput over stock -O3 on Apple M3 Pro, with identical text on tested prompts.',
+      'TokenForge: six agents propose llama2.c kernels; an independent harness gave 7.95× throughput over stock -O3 on unseen stories110M on Apple M3 Pro, with identical text on tested prompts.',
       'DispatchIQ: across 50 held-out simulated days, 37.9% lower cost than a naive baseline and zero infeasible days.',
       'ProofMint: self-improving tools that need a held-out pass and human approval before adoption.',
     ],
