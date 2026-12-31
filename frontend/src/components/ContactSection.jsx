@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useState } from 'react';
 import { ArrowRight, Linkedin, Instagram, FileText, Github, Loader2 } from 'lucide-react';
+import { sendContactMessage } from '../lib/sendContactMessage';
 
 const XIcon = () => <span style={{ fontSize: '20px', fontWeight: 'bold' }}>𝕏</span>;
 
@@ -25,24 +26,7 @@ const ContactSection = () => {
     setStatus({ loading: true, success: null, error: null });
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      });
-
-      if (!response.ok) {
-        let body = '';
-        try {
-          body = await response.text();
-        } catch (err) {
-          console.warn('Failed to read error body', err);
-        }
-        console.error('Contact API error', response.status, response.statusText, body);
-        throw new Error('Your message could not be sent. Please reach me on LinkedIn instead.');
-      }
+      await sendContactMessage(formData);
 
       setStatus({
         loading: false,
