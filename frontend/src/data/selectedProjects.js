@@ -14,8 +14,8 @@ export const selectedProjects = [
         "url": "/veloce"
       },
       {
-        "label": "Product overview",
-        "url": "https://veloce-agenticos-public.vercel.app/"
+        "label": "veloceos.tech",
+        "url": "https://veloceos.tech"
       },
       {
         "label": "Product experience",
