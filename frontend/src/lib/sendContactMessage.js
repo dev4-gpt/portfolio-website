@@ -1,13 +1,15 @@
-const ENDPOINT = 'https://api.web3forms.com/submit';
+import { WEB3FORMS_ACCESS_KEY } from '../data/contactKey';
+
+const ENDPOINT ='https://api.web3forms.com/submit';
 const FAILED = 'Your message could not be sent. Please reach me on LinkedIn instead.';
 
 // The Web3Forms access key is designed to be public: it only lets a form email its owner.
 export async function sendContactMessage(
   form,
-  { accessKey = process.env.REACT_APP_WEB3FORMS_KEY, fetchFn = window.fetch.bind(window) } = {},
+  { accessKey = WEB3FORMS_ACCESS_KEY, fetchFn = window.fetch.bind(window) } = {},
 ) {
   if (!accessKey) {
-    console.error('Contact form: REACT_APP_WEB3FORMS_KEY is not set in this build.');
+    console.error('Contact form: no Web3Forms access key in data/contactKey.js.');
     throw new Error(FAILED);
   }
 

@@ -175,6 +175,13 @@ const ContactSection = () => {
                 </>
               )}
             </button>
+            <a
+              href="mailto:aryamandev.b@gmail.com"
+              className="submit-btn"
+              style={{ marginLeft: '12px', marginTop: '12px', textDecoration: 'none' }}
+            >
+              Email me
+            </a>
           </form>
 
           <div className="social-links-footer">
