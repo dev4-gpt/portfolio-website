@@ -61,13 +61,11 @@ export const verticals = [
     summary: 'Multi-agent research and analysis with claims traced to their source.',
     working: [
       'ResearchOS: literature discovery, drafting, simulated peer review and venue-specific LaTeX drafts, with claim provenance.',
-      'MarketMind: five specialist financial signals run in parallel with LangGraph.',
     ],
     next: 'Connecting research tasks to the host.',
     stack: ['Python', 'FastAPI', 'LangGraph', 'RAG'],
     links: [
       { label: 'ResearchOS code', url: repo('ResearchOS') },
-      { label: 'MarketMind code', url: repo('MultiAgent-stock-crypto-analyst') },
     ],
   },
   {
@@ -152,12 +150,12 @@ export const verticals = [
     links: [{ label: 'Earlier analyzer code', url: repo('Autonomous-Legal-Document-Analyzer') }],
   },
   {
-    id: 'finance', name: 'Finance', stage: 'Later candidate',
+    id: 'finance', name: 'Finance', stage: 'Prototype',
     summary: 'Market and financial analysis agents.',
-    working: [],
-    next: 'A regulated area: starts only after the core passes its release gate.',
+    working: ['MarketMind: five specialist financial signals run in parallel with LangGraph.'],
+    next: 'A regulated area: connects to the host only after the core passes its release gate.',
     stack: ['Python', 'LangGraph'],
-    links: [{ label: 'Earlier analyst code', url: repo('MultiAgent-stock-crypto-analyst') }],
+    links: [{ label: 'MarketMind code', url: repo('MultiAgent-stock-crypto-analyst') }],
   },
   {
     id: 'health', name: 'Health & coaching', stage: 'Later candidate',

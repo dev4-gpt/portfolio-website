@@ -91,6 +91,7 @@ const AboutPage = () => {
                     <div>{item.period}</div>
                   </div>
                 </div>
+                <p className="career-context">{item.context}</p>
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px' }}>
                   {item.achievements.map((achievement) => (
                     <li key={achievement} style={{ paddingLeft: '20px', position: 'relative', color: 'rgba(240, 237, 232, 0.8)' }}>

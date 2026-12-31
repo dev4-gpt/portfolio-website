@@ -155,3 +155,15 @@ html { scroll-padding-top: 100px; }
 .journey-still .journey-panel h2 { font-size: 32px; }
 /* `clip` hides sideways overflow without creating a scroll box, which would break position: sticky. */
 body, .App { overflow-x: clip; overflow-y: visible; }
+
+.contact-panel { align-self: start; padding: clamp(24px,3vw,40px); border: 1px solid rgba(201,169,110,.25); border-radius: 7px; background: rgba(201,169,110,.05); }
+.contact-panel-status { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-weight: 700; }
+.contact-panel-status span { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; }
+.contact-panel dl { margin: 0; }
+.contact-panel dl > div { padding: 18px 0; border-bottom: 1px solid rgba(201,169,110,.18); }
+.contact-panel dt { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #C9A96E; }
+.contact-panel dd { margin: 6px 0 0; font-size: 18px; line-height: 1.5; }
+.contact-panel-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; color: #C9A96E; font-weight: 700; text-decoration: none; }
+
+.contact-panel dd { white-space: pre-line; }
+.career-context { max-width: 68ch; margin: 8px 0 12px; line-height: 1.7; opacity: 0.85; }

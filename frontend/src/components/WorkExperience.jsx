@@ -19,6 +19,7 @@ const WorkExperience = () => (
           <div className="career-what">
             <h3>{job.role}</h3>
             <p className="career-company">{job.company}</p>
+            <p className="career-context">{job.context}</p>
             <ul>
               {job.achievements.map((line) => <li key={line}>{line}</li>)}
             </ul>
