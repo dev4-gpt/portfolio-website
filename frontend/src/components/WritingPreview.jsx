@@ -9,7 +9,7 @@ const writings = [
     platform: 'Substack',
     date: 'May 2026',
     excerpt: 'Why combining LangGraph\'s fan-out architecture with Groq\'s Llama-3.3 is rendering sequential AI chains obsolete...',
-    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3',
+    image: '/diagrams/marketmind.svg',
     url: 'https://open.substack.com/pub/aryamandev/p/democratizing-alpha-why-parallel?r=q7npe&utm_campaign=post-expanded-share&utm_medium=post%20viewer',
   },
   {
@@ -17,7 +17,7 @@ const writings = [
     platform: 'Medium',
     date: 'Apr 2026',
     excerpt: 'End-to-end n8n automation pipeline that screens 847 jobs and filters 72% automatically...',
-    image: 'https://images.unsplash.com/photo-1770486036751-e55247238964',
+    image: '/diagrams/job-automation.svg',
     url: 'https://medium.com/@aryamandev.college/how-i-built-an-ai-powered-job-application-machine-and-saved-30-hours-per-week-1db7021e56c2',
   },
 ];

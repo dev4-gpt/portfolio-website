@@ -3,7 +3,7 @@ export const selectedProjects = [
     "title": "Veloce AgenticOS",
     "category": "Agentic AI / Product",
     "description": "Local-first AI operating layer for agent orchestration, persistent organizational context, model routing and human approval. A shared host with separate product verticals, each shown with its current stage.",
-    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+    "image": "/diagrams/veloce.svg",
     "tags": [
       "AI Engineering",
       "Automation"
@@ -27,7 +27,7 @@ export const selectedProjects = [
     "title": "AI Use, Risk and Assurance platform",
     "category": "Team capstone · Bradford White · Penn State",
     "description": "A governance workflow for proposing, reviewing and monitoring AI use cases. Submissions are scored into four risk tiers by fixed rules, not by a model. A review panel decides, executives also decide critical cases, and approved work goes through a pilot into monitored production, with an audit log. Built from a browser wireframe into a React app with a Python engine, with support for Azure and Microsoft sign-in.",
-    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+    "image": "/diagrams/ai-assurance.svg",
     "tags": [
       "Research",
       "AI Engineering"
@@ -37,8 +37,8 @@ export const selectedProjects = [
   {
     "title": "TokenForge",
     "category": "LLM Systems / Evaluation",
-    "description": "Six agents propose C kernel optimizations; an independent harness validates generated text and benchmarks throughput. Achieved 7.82× geometric-mean speedup vs. stock -O3 across three tested model sizes on Apple M3 Pro, with identical generated text on tested prompts.",
-    "image": "https://images.unsplash.com/photo-1678845530864-18a666ca9762",
+    "description": "Six agents propose C kernel optimizations; an independent harness validates generated text and benchmarks throughput. Achieved 7.95× speedup vs. stock -O3 on unseen stories110M on Apple M3 Pro, with identical generated text on tested prompts.",
+    "image": "/diagrams/tokenforge.svg",
     "tags": [
       "AI Engineering",
       "Research"
@@ -59,7 +59,7 @@ export const selectedProjects = [
     "title": "DispatchIQ",
     "category": "Agentic AI / Operations",
     "description": "A multi-agent field-service scheduling simulator where deterministic code checks feasibility and scores policies. Across 50 held-out simulated days: 37.9% lower cost vs. a naive baseline, 74.1% on-time service vs. 58.9%, zero infeasible days.",
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+    "image": "/diagrams/dispatchiq.svg",
     "tags": [
       "AI Engineering",
       "Automation",
@@ -77,7 +77,7 @@ export const selectedProjects = [
     "title": "ResearchOS",
     "category": "Multi-Agent Research",
     "description": "Seven-agent research workflow coordinating literature discovery, drafting, simulated peer review and revision. Claim provenance separates recorded measurements from generated text; supports venue-specific LaTeX manuscript drafts.",
-    "image": "https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b0",
+    "image": "/diagrams/researchos.svg",
     "tags": [
       "AI Engineering",
       "Research",
@@ -99,7 +99,7 @@ export const selectedProjects = [
     "title": "AtelierOS",
     "category": "Spatial AI / Product",
     "description": "Architecture product combining CAD floorplan editing, 3D reconstruction and generative rendering with an automated cost estimator and geometry-driven advisory compliance checks.",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+    "image": "/diagrams/atelieros.svg",
     "tags": [
       "AI Engineering",
       "Computer Vision",
@@ -117,7 +117,7 @@ export const selectedProjects = [
     "title": "StratosGTM",
     "category": "Voice AI / Revenue Operations",
     "description": "Browser-based voice agent with AssemblyAI tool calling for lead qualification and live CRM updates. Incorporates AI disclosure, recording-consent workflows and audit records; public demo uses test-mode billing.",
-    "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008",
+    "image": "/diagrams/stratosgtm.svg",
     "tags": [
       "AI Engineering",
       "Automation"
@@ -138,7 +138,7 @@ export const selectedProjects = [
     "title": "MarketMind",
     "category": "Multi-Agent / Finance",
     "description": "A LangGraph fan-out/fan-in analyst combining five specialist financial signals: technicals, sentiment, on-chain, macro and risk.",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3",
+    "image": "/diagrams/marketmind.svg",
     "tags": [
       "AI Engineering",
       "Automation"
@@ -155,7 +155,7 @@ export const selectedProjects = [
     "title": "Aetheris Spatial",
     "category": "Spatial Intelligence",
     "description": "Geospatial intelligence prototype with public-source feed adapters, source and freshness labels, replayable decisions, and an AI copilot.",
-    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+    "image": "/diagrams/aetheris.svg",
     "tags": [
       "AI Engineering",
       "Research"
@@ -172,7 +172,7 @@ export const selectedProjects = [
     "title": "Veloce Forge",
     "category": "Agent Governance / Evaluation",
     "description": "Governed self-improving tools with separate stages for proposal, sandboxed execution, independent evaluation and human review. Approval binds to an evaluated code hash; budget holds and settlement use Stripe test mode.",
-    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+    "image": "/diagrams/forge.svg",
     "tags": [
       "AI Engineering",
       "Research",

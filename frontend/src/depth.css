@@ -167,3 +167,9 @@ body, .App { overflow-x: clip; overflow-y: visible; }
 
 .contact-panel dd { white-space: pre-line; }
 .career-context { max-width: 68ch; margin: 8px 0 12px; line-height: 1.7; opacity: 0.85; }
+
+/* Project diagrams: show the whole drawing, never crop or dim it */
+.depth-project-photo img[src^="/diagrams/"],
+.writing-image img[src^="/diagrams/"],
+.project-image img[src^="/diagrams/"] { object-fit: contain; filter: none; background: #0d0c0b; }
+.depth-project-visual:has(img[src^="/diagrams/"])::after { display: none; }
