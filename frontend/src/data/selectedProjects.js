@@ -2,13 +2,17 @@ export const selectedProjects = [
   {
     "title": "Veloce AgenticOS",
     "category": "Agentic AI / Product",
-    "description": "Local-first AI operating layer for agent orchestration, persistent organizational context, model routing and human approval. Six layers organize command, context, orchestration, creation, governance and delivery.",
+    "description": "Local-first AI operating layer for agent orchestration, persistent organizational context, model routing and human approval. A shared host with separate product verticals, each shown with its current stage.",
     "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
     "tags": [
       "AI Engineering",
       "Automation"
     ],
     "links": [
+      {
+        "label": "Read the case study",
+        "url": "/veloce"
+      },
       {
         "label": "Product overview",
         "url": "https://veloce-agenticos-public.vercel.app/"

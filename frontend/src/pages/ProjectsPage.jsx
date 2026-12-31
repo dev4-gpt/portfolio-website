@@ -75,9 +75,7 @@ const projects = [
     image: 'https://images.unsplash.com/photo-1589254065878-42c9da997008',
     tags: ['AI Engineering', 'Automation'],
     links: [
-      { label: 'GitHub Repo', url: 'https://github.com/dev4-gpt/Debugging-voice-agent' },
-      { label: 'Live Demo (Replit)', url: 'https://replit.com/@aryamansdev96/Debugging-voice-agent' }
-    ],
+      { label: 'GitHub Repo', url: 'https://github.com/dev4-gpt/Debugging-voice-agent' }    ],
   },
   {
     title: 'Adversarial Attacks on Deep Vision Models',

@@ -12,10 +12,10 @@ const HomePage = () => {
   return (
     <div className="home-page">
       <ParallaxHero />
-      <HorizontalSkills />
-      <AboutSnapshot />
-      <WorkExperience />
       <FeaturedProjects />
+      <WorkExperience />
+      <AboutSnapshot />
+      <HorizontalSkills />
       <PlatformCards />
       <FAQ />
       <WritingPreview />

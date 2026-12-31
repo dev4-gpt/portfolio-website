@@ -18,6 +18,7 @@ const Navigation = () => {
   const navItems = [
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
+    { name: 'Veloce', path: '/veloce' },
     { name: 'Projects', path: '/projects' },
     { name: 'Writing', path: '/writing' },
     { name: 'Contact', path: '/#contact' },
