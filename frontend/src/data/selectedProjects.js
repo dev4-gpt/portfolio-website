@@ -24,6 +24,16 @@ export const selectedProjects = [
     ]
   },
   {
+    "title": "AI Use, Risk and Assurance platform",
+    "category": "Team capstone · Bradford White · Penn State",
+    "description": "A governance workflow for proposing, reviewing and monitoring AI use cases. Submissions are scored into four risk tiers by fixed rules, not by a model. A review panel decides, executives also decide critical cases, and approved work goes through a pilot into monitored production, with an audit log. Built from a browser wireframe into a React app with a Python engine, with support for Azure and Microsoft sign-in.",
+    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+    "tags": [
+      "Research",
+      "AI Engineering"
+    ]
+  },
+  {
     "title": "TokenForge",
     "category": "LLM Systems / Evaluation",
     "description": "Six agents propose C kernel optimizations; an independent harness validates generated text and benchmarks throughput. Achieved 7.82× geometric-mean speedup vs. stock -O3 across three tested model sizes on Apple M3 Pro, with identical generated text on tested prompts.",
@@ -148,16 +158,6 @@ export const selectedProjects = [
         "label": "Project demo",
         "url": "https://aetheris-spatial.vercel.app"
       }
-    ]
-  },
-  {
-    "title": "Bradford White AI Governance Capstone",
-    "category": "Enterprise AI / Governance",
-    "description": "AI risk and governance framework addressing model risk management and responsible deployment. Client-facing capstone; no proprietary project details or code are published.",
-    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
-    "tags": [
-      "Research",
-      "AI Engineering"
     ]
   },
   {

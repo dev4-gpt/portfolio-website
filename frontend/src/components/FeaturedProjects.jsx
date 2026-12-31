@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { selectedProjects } from '../data/selectedProjects';
 import ProjectCard from './projects/ProjectCard';
 
-const projects = selectedProjects.slice(0, 8);
+const projects = selectedProjects.slice(0, 9);
 
 const FeaturedProjects = () => (
   <section className="section-container featured-projects depth-featured" id="projects">
