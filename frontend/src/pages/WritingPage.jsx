@@ -4,6 +4,15 @@ import { useState } from 'react';
 
 const writings = [
   {
+    title: 'How a change you can\'t see took an image classifier from 70% to 0%',
+    platform: 'Medium',
+    date: 'Dec 2026',
+    excerpt: 'Adversarial attacks on ResNet-34, and which of them carried over to a second model.',
+    image: '/diagrams/adversarial.svg',
+    url: 'https://medium.com/@aryamandev.college/how-a-change-you-cant-see-took-an-image-classifier-from-70-to-0-532d863c0f73',
+    category: 'Research',
+  },
+  {
     title: 'The AI proposes, plain code decides',
     platform: 'Substack · Subscribers',
     date: 'Dec 2026',
