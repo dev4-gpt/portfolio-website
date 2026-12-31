@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import '@/App.css';
-import CustomCursor from './components/CustomCursor';
+import './depth.css';
+import { MotionConfig } from 'framer-motion';
 import Navigation from './components/Navigation';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
@@ -9,9 +10,9 @@ import WritingPage from './pages/WritingPage';
 
 function App() {
   return (
+    <MotionConfig reducedMotion="user">
     <Router>
       <div className="App">
-        <CustomCursor />
         <Navigation />
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -21,6 +22,7 @@ function App() {
         </Routes>
       </div>
     </Router>
+    </MotionConfig>
   );
 }
 
