@@ -79,6 +79,7 @@ const VelocePage = () => {
           </div>
         </div>
 
+        <a href="https://veloceos.tech" className="browse-all" target="_blank" rel="noopener noreferrer">Visit veloceos.tech ↗</a>
         <Link to="/projects" className="browse-all">All projects →</Link>
       </section>
     </div>

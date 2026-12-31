@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useState, useRef, useMemo } from 'react';
-import ProjectFilterBar from '../components/projects/ProjectFilterBar';
 import ProjectCard from '../components/projects/ProjectCard';
 import ParallaxBackground from '../components/projects/ParallaxBackground';
 
@@ -16,14 +15,6 @@ const projects = [
     image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995',
     tags: ['AI Engineering', 'Research'],
     link: 'https://github.com/dev4-gpt/agentos',
-  },
-  {
-    title: 'MarketMind',
-    category: 'FinTech / Multi-Agent AI',
-    description: 'Parallel multi-agent financial analyst delivering stock/crypto verdicts in under 5 seconds. Uses LangGraph fan-out architecture with Groq Llama-3.3-70B, analyzing price action, sentiment, on-chain metrics, macro indicators, and risk simultaneously before synthesis into BUY/HOLD/SELL recommendations.',
-    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3',
-    tags: ['AI Engineering', 'Research'],
-    link: 'https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst',
   },
   {
     title: 'AI Job Application Automation',
@@ -121,7 +112,7 @@ const filters = ['All', 'AI Engineering', 'Computer Vision', 'Automation', 'Rese
 
 const ProjectsPage = () => {
   const [activeFilter, setActiveFilter] = useState('All');
-  const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
+  const [ref, inView] = useInView({ triggerOnce: true, threshold: 0 });
   const containerRef = useRef(null);
   
   // Parallax scroll effect
@@ -132,7 +123,6 @@ const ProjectsPage = () => {
   
   // Create different parallax speeds for depth
   const y1 = useTransform(scrollYProgress, [0, 1], [0, -100]);
-  const y2 = useTransform(scrollYProgress, [0, 1], [0, -50]);
   const y3 = useTransform(scrollYProgress, [0, 1], [0, 100]);
 
   const filteredProjects = useMemo(() => {
@@ -141,10 +131,6 @@ const ProjectsPage = () => {
       : projects.filter(p => p.tags.includes(activeFilter));
   }, [activeFilter]);
 
-  const getParallaxSpeed = (index) => {
-    const speeds = [y1, y2, y3];
-    return speeds[index % 3];
-  };
 
   return (
     <div className="projects-page" style={{ paddingTop: '120px' }} ref={containerRef}>
@@ -159,7 +145,7 @@ const ProjectsPage = () => {
           style={{ position: 'relative', zIndex: 1 }}
         >
           <div className="section-header">
-            <h1 className="section-title" style={{ fontSize: 'clamp(48px, 8vw, 80px)' }}>All Projects</h1>
+            <h1 className="section-title" style={{ fontSize: 'clamp(48px, 8vw, 80px)' }}>Project archive</h1>
             <p className="section-subtitle">
               A collection of work spanning AI research, automation, and creative applications
             </p>
@@ -170,6 +156,7 @@ const ProjectsPage = () => {
               <button
                 key={filter}
                 onClick={() => setActiveFilter(filter)}
+                aria-pressed={activeFilter === filter}
                 style={{
                   padding: '10px 24px',
                   background: activeFilter === filter ? '#C9A96E' : 'rgba(26, 24, 20, 0.6)',
@@ -193,14 +180,12 @@ const ProjectsPage = () => {
             gap: '40px', 
             position: 'relative', 
             zIndex: 1,
-            alignItems: 'start',
+            alignItems: 'stretch',
           }}>
-            {filteredProjects.map((project, index) => (
+            {filteredProjects.map((project) => (
               <ProjectCard 
                 key={project.title}
                 project={project}
-                index={index}
-                parallaxY={getParallaxSpeed(index)}
               />
             ))}
           </div>

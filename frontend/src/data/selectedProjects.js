@@ -14,14 +14,25 @@ export const selectedProjects = [
         "url": "/veloce"
       },
       {
-        "label": "Product overview",
-        "url": "https://veloce-agenticos-public.vercel.app/"
+        "label": "veloceos.tech",
+        "url": "https://veloceos.tech"
       },
       {
         "label": "Product experience",
         "url": "https://product-experience-five.vercel.app"
       }
     ]
+  },
+  {
+    "title": "AI Use, Risk and Assurance platform",
+    "category": "Team capstone · Bradford White · Penn State",
+    "description": "A governance workflow for proposing, reviewing and monitoring AI use cases. Submissions are scored into four risk tiers by fixed rules, not by a model. A review panel decides, executives also decide critical cases, and approved work goes through a pilot into monitored production, with an audit log. Built from a browser wireframe into a React app with a Python engine, with support for Azure and Microsoft sign-in.",
+    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+    "tags": [
+      "Research",
+      "AI Engineering"
+    ],
+    "vertical": "Basis for Veloce Govern"
   },
   {
     "title": "TokenForge",
@@ -41,7 +52,8 @@ export const selectedProjects = [
         "label": "Demo video",
         "url": "https://www.youtube.com/watch?v=2ZHimN2vUzo"
       }
-    ]
+    ],
+    "vertical": "Veloce Forge"
   },
   {
     "title": "DispatchIQ",
@@ -58,27 +70,8 @@ export const selectedProjects = [
         "label": "Code and evaluation results",
         "url": "https://github.com/dev4-gpt/DispatchIQ"
       }
-    ]
-  },
-  {
-    "title": "StratosGTM",
-    "category": "Voice AI / Revenue Operations",
-    "description": "Browser-based voice agent with AssemblyAI tool calling for lead qualification and live CRM updates. Incorporates AI disclosure, recording-consent workflows and audit records; public demo uses test-mode billing.",
-    "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008",
-    "tags": [
-      "AI Engineering",
-      "Automation"
     ],
-    "links": [
-      {
-        "label": "Live demo",
-        "url": "https://stratosgtm.vercel.app"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/dev4-gpt/VoiceAI"
-      }
-    ]
+    "vertical": "Veloce Forge"
   },
   {
     "title": "ResearchOS",
@@ -99,7 +92,8 @@ export const selectedProjects = [
         "label": "Veloce Research OS",
         "url": "https://github.com/dev4-gpt/veloce-research-os"
       }
-    ]
+    ],
+    "vertical": "Veloce Research"
   },
   {
     "title": "AtelierOS",
@@ -116,28 +110,46 @@ export const selectedProjects = [
         "label": "Code",
         "url": "https://github.com/dev4-gpt/OpenArchai"
       }
-    ]
+    ],
+    "vertical": "Veloce Atelier"
   },
   {
-    "title": "Bradford White AI Governance Capstone",
-    "category": "Enterprise AI / Governance",
-    "description": "AI risk and governance framework addressing model risk management and responsible deployment. Client-facing capstone; no proprietary project details or code are published.",
-    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
-    "tags": [
-      "Research",
-      "AI Engineering"
-    ]
-  },
-  {
-    "title": "Veloce Forge",
-    "category": "Agent Governance / Evaluation",
-    "description": "Governed self-improving tools with separate stages for proposal, sandboxed execution, independent evaluation and human review. Approval binds to an evaluated code hash; budget holds and settlement use Stripe test mode.",
-    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+    "title": "StratosGTM",
+    "category": "Voice AI / Revenue Operations",
+    "description": "Browser-based voice agent with AssemblyAI tool calling for lead qualification and live CRM updates. Incorporates AI disclosure, recording-consent workflows and audit records; public demo uses test-mode billing.",
+    "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008",
     "tags": [
       "AI Engineering",
-      "Research",
       "Automation"
-    ]
+    ],
+    "links": [
+      {
+        "label": "Live demo",
+        "url": "https://stratosgtm.vercel.app"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/dev4-gpt/VoiceAI"
+      }
+    ],
+    "vertical": "Veloce Growth"
+  },
+  {
+    "title": "MarketMind",
+    "category": "Multi-Agent / Finance",
+    "description": "A LangGraph fan-out/fan-in analyst combining five specialist financial signals: technicals, sentiment, on-chain, macro and risk.",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3",
+    "tags": [
+      "AI Engineering",
+      "Automation"
+    ],
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst"
+      }
+    ],
+    "vertical": "Veloce Research"
   },
   {
     "title": "Aetheris Spatial",
@@ -153,6 +165,19 @@ export const selectedProjects = [
         "label": "Project demo",
         "url": "https://aetheris-spatial.vercel.app"
       }
-    ]
+    ],
+    "vertical": "Veloce Aetheris"
+  },
+  {
+    "title": "Veloce Forge",
+    "category": "Agent Governance / Evaluation",
+    "description": "Governed self-improving tools with separate stages for proposal, sandboxed execution, independent evaluation and human review. Approval binds to an evaluated code hash; budget holds and settlement use Stripe test mode.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+    "tags": [
+      "AI Engineering",
+      "Research",
+      "Automation"
+    ],
+    "vertical": "Veloce Forge"
   }
 ];
