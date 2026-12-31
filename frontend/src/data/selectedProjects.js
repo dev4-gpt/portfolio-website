@@ -149,7 +149,7 @@ export const selectedProjects = [
         "url": "https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst"
       }
     ],
-    "vertical": "Veloce Research"
+    "vertical": "Veloce Finance"
   },
   {
     "title": "Aetheris Spatial",

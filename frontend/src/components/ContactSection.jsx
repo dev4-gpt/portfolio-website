@@ -1,10 +1,18 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Linkedin, Instagram, FileText, Github, Loader2 } from 'lucide-react';
 import { sendContactMessage } from '../lib/sendContactMessage';
 
 const XIcon = () => <span style={{ fontSize: '20px', fontWeight: 'bold' }}>𝕏</span>;
+
+const openTo = [
+  ['Looking for', 'Applied AI engineering and AI product roles'],
+  ['I build', 'Agentic systems, applied AI products and dependable ML workflows'],
+  ['Studied', 'M.S. in Artificial Intelligence, Penn State\nM.S. in Computer Engineering, NYU\nB.Tech. in Mechatronics, minor in Data Science, Manipal'],
+  ['Based in', 'Philadelphia, PA'],
+];
 
 const ContactSection = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.2 });
@@ -72,22 +80,18 @@ const ContactSection = () => {
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.8 }}
       >
-        <div className="contact-image-wrapper">
-          <div className="contact-image">
-            <img 
-              src="/profile-photo.jpg" 
-              alt="Aryaman Singh Dev"
-            />
-            <motion.div
-              className="hi-pill"
-              initial={{ scale: 0 }}
-              animate={inView ? { scale: 1 } : {}}
-              transition={{ delay: 0.4, type: 'spring' }}
-            >
-              Hi 👋
-            </motion.div>
-          </div>
-        </div>
+        <aside className="contact-panel" aria-label="What I am looking for">
+          <p className="contact-panel-status"><span aria-hidden="true" />Available for work</p>
+          <dl>
+            {openTo.map(([label, value]) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+          <Link to="/projects" className="contact-panel-link">See what I&apos;ve built <ArrowRight size={16} /></Link>
+        </aside>
 
         <div className="contact-form">
           <div style={{ display: 'flex', alignItems: 'center', gap: '20px', marginBottom: '32px' }}>
