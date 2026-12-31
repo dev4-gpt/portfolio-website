@@ -127,3 +127,15 @@ html { scroll-padding-top: 100px; }
   .depth-project-grid > .depth-project:last-child:nth-child(even) .depth-project-visual { aspect-ratio: auto; min-height: 260px; }
 }
 .projects-page .depth-project { height: 100%; }
+
+/* Career timeline */
+.career-timeline { list-style: none; margin: 0; padding: 0; }
+.career-item { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 36px; border-top: 1px solid var(--depth-line); padding: 34px 0; }
+.career-when { color: var(--depth-muted); font-size: 14px; }
+.career-when p { margin: 0; }
+.career-period { color: var(--depth-accent); font-weight: 700; }
+.career-what h3 { margin: 0; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.25; letter-spacing: -.02em; }
+.career-company { margin: 4px 0 14px; color: var(--depth-accent); font-weight: 600; }
+.career-what ul { margin: 0; padding-left: 18px; color: var(--depth-muted); line-height: 1.75; max-width: 70ch; }
+.career-what a { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--depth-accent); font-weight: 650; font-size: 14px; }
+@media (max-width: 760px) { .career-item { grid-template-columns: minmax(0, 1fr); gap: 10px; } }

@@ -61,26 +61,6 @@ export const selectedProjects = [
     ]
   },
   {
-    "title": "StratosGTM",
-    "category": "Voice AI / Revenue Operations",
-    "description": "Browser-based voice agent with AssemblyAI tool calling for lead qualification and live CRM updates. Incorporates AI disclosure, recording-consent workflows and audit records; public demo uses test-mode billing.",
-    "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008",
-    "tags": [
-      "AI Engineering",
-      "Automation"
-    ],
-    "links": [
-      {
-        "label": "Live demo",
-        "url": "https://stratosgtm.vercel.app"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/dev4-gpt/VoiceAI"
-      }
-    ]
-  },
-  {
     "title": "ResearchOS",
     "category": "Multi-Agent Research",
     "description": "Seven-agent research workflow coordinating literature discovery, drafting, simulated peer review and revision. Claim provenance separates recorded measurements from generated text; supports venue-specific LaTeX manuscript drafts.",
@@ -119,6 +99,58 @@ export const selectedProjects = [
     ]
   },
   {
+    "title": "StratosGTM",
+    "category": "Voice AI / Revenue Operations",
+    "description": "Browser-based voice agent with AssemblyAI tool calling for lead qualification and live CRM updates. Incorporates AI disclosure, recording-consent workflows and audit records; public demo uses test-mode billing.",
+    "image": "https://images.unsplash.com/photo-1589254065878-42c9da997008",
+    "tags": [
+      "AI Engineering",
+      "Automation"
+    ],
+    "links": [
+      {
+        "label": "Live demo",
+        "url": "https://stratosgtm.vercel.app"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/dev4-gpt/VoiceAI"
+      }
+    ]
+  },
+  {
+    "title": "MarketMind",
+    "category": "Multi-Agent / Finance",
+    "description": "A LangGraph fan-out/fan-in analyst combining five specialist financial signals: technicals, sentiment, on-chain, macro and risk.",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3",
+    "tags": [
+      "AI Engineering",
+      "Automation"
+    ],
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst"
+      }
+    ]
+  },
+  {
+    "title": "Aetheris Spatial",
+    "category": "Spatial Intelligence",
+    "description": "Geospatial intelligence prototype with public-source feed adapters, source and freshness labels, replayable decisions, and an AI copilot.",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+    "tags": [
+      "AI Engineering",
+      "Research"
+    ],
+    "links": [
+      {
+        "label": "Project demo",
+        "url": "https://aetheris-spatial.vercel.app"
+      }
+    ]
+  },
+  {
     "title": "Bradford White AI Governance Capstone",
     "category": "Enterprise AI / Governance",
     "description": "AI risk and governance framework addressing model risk management and responsible deployment. Client-facing capstone; no proprietary project details or code are published.",
@@ -137,22 +169,6 @@ export const selectedProjects = [
       "AI Engineering",
       "Research",
       "Automation"
-    ]
-  },
-  {
-    "title": "Aetheris Spatial",
-    "category": "Spatial Intelligence",
-    "description": "Geospatial intelligence prototype with public-source feed adapters, source and freshness labels, replayable decisions, and an AI copilot.",
-    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
-    "tags": [
-      "AI Engineering",
-      "Research"
-    ],
-    "links": [
-      {
-        "label": "Project demo",
-        "url": "https://aetheris-spatial.vercel.app"
-      }
     ]
   }
 ];

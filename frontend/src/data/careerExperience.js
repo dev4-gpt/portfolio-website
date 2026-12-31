@@ -1,14 +1,5 @@
 const careerExperience = [
   {
-    "company": "Bradford White",
-    "role": "AI Consultancy Capstone",
-    "location": "Penn State",
-    "period": "Capstone",
-    "achievements": [
-      "Developed an AI risk and governance framework covering model risk management and responsible deployment."
-    ]
-  },
-  {
     "company": "Pennsylvania State University",
     "role": "Graduate Research Assistant — AI Safety & Alignment",
     "location": "Malvern, PA",
@@ -26,7 +17,11 @@ const careerExperience = [
     "achievements": [
       "Evaluated FGSM, iterative PGD, and localized patch attacks on ResNet-34 using PyTorch.",
       "Under the tested PGD setting, top-1 accuracy fell from 70.4% to 0%; studied transferability and robustness across architectures."
-    ]
+    ],
+    "link": {
+      "label": "Project code",
+      "url": "https://github.com/dev4-gpt/Adversarial-attacks"
+    }
   },
   {
     "company": "SymphonyAI",
@@ -36,7 +31,11 @@ const careerExperience = [
     "achievements": [
       "Engineered predictive-maintenance time-series models associated with 25% lower downtime and 3% lower energy waste.",
       "Automated YOLOv7 P&ID tag classification, reducing misclassifications by 30%."
-    ]
+    ],
+    "link": {
+      "label": "Related code",
+      "url": "https://github.com/dev4-gpt/GenAI-and-PredAI-for-improved-industrial-processes"
+    }
   },
   {
     "company": "Biocube Matrics / Bioqube.ai",
@@ -56,6 +55,15 @@ const careerExperience = [
     "achievements": [
       "Implemented Conv-LSTM and Bi-LSTM pose-estimation models with 95% benchmark accuracy.",
       "Developed modular Python APIs and used AWS SageMaker for distributed training."
+    ]
+  },
+  {
+    "company": "Bradford White",
+    "role": "AI Consultancy Capstone",
+    "location": "Penn State",
+    "period": "Capstone",
+    "achievements": [
+      "Developed an AI risk and governance framework covering model risk management and responsible deployment."
     ]
   }
 ];

@@ -17,14 +17,6 @@ const projects = [
     link: 'https://github.com/dev4-gpt/agentos',
   },
   {
-    title: 'MarketMind',
-    category: 'FinTech / Multi-Agent AI',
-    description: 'Parallel multi-agent financial analyst delivering stock/crypto verdicts in under 5 seconds. Uses LangGraph fan-out architecture with Groq Llama-3.3-70B, analyzing price action, sentiment, on-chain metrics, macro indicators, and risk simultaneously before synthesis into BUY/HOLD/SELL recommendations.',
-    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3',
-    tags: ['AI Engineering', 'Research'],
-    link: 'https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst',
-  },
-  {
     title: 'AI Job Application Automation',
     category: 'AI Automation',
     description: 'Dual-system automation combining JobReach and CareerOps X AIhawk for intelligent job matching, application tracking, and ATS optimization. n8n + Claude pipeline cutting application time by 60% with smart screening.',
