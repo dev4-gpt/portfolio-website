@@ -1,82 +1,38 @@
-import { motion } from 'framer-motion';
+import { useRef } from 'react';
+import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
-const ProjectCard = ({ project, index, parallaxY }) => {
-  const handleClick = () => {
-    if (project.link) {
-      window.open(project.link, '_blank', 'noopener,noreferrer');
-    }
-  };
-
-  const renderLinks = () => {
-    if (project.links) {
-      return (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          {project.links.map((link) => (
-            <a
-              key={link.url}
-              href={link.url}
-              target={link.url.startsWith('/') ? undefined : '_blank'}
-              rel="noopener noreferrer"
-              onClick={(e) => e.stopPropagation()}
-              style={{ color: '#C9A96E', fontWeight: '600', textDecoration: 'none' }}
-            >
-              {link.label} →
-            </a>
-          ))}
-        </div>
-      );
-    }
-    
-    if (project.link) {
-      return <span style={{ color: '#C9A96E', fontWeight: '600' }}>View Project →</span>;
-    }
-    
-    return null;
-  };
+const ProjectCard = ({ project, flagship = false }) => {
+  const ref = useRef(null);
+  const reduced = useReducedMotion();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
+  const imageY = useTransform(scrollYProgress, [0, 1], [-22, 22]);
+  const frameY = useTransform(scrollYProgress, [0, 1], [12, -12]);
 
   return (
-    <motion.div
-      className="project-card"
-      initial={{ opacity: 0, y: 30 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ delay: index * 0.1 }}
-      style={{ 
-        minHeight: '500px',
-        height: 'auto',
-        cursor: (project.link || project.links) ? 'pointer' : 'default',
-        y: parallaxY,
-        display: 'flex',
-        flexDirection: 'column',
-      }}
-      onClick={handleClick}
-    >
-      <div className="project-image" style={{ flexShrink: 0 }}>
-        <img src={project.image} alt={project.title} />
+    <article ref={ref} className={`depth-project ${flagship ? 'depth-project-flagship' : ''}`}>
+      <div className="depth-project-visual">
+        <motion.div className="depth-project-photo" style={reduced ? {} : { y: imageY }}>
+          <img src={project.image} alt="" loading="lazy" decoding="async" />
+        </motion.div>
+        <motion.div className="depth-project-frame" aria-hidden="true" style={reduced ? {} : { y: frameY }} />
       </div>
-      <div className="project-overlay" />
-      <div className="project-category">{project.category}</div>
-      <div className="project-content" style={{ 
-        flex: 1,
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        padding: '24px',
-      }}>
-        <div>
-          <h3 className="project-title" style={{ marginBottom: '12px' }}>{project.title}</h3>
-          <p className="project-description" style={{ 
-            lineHeight: '1.6',
-            marginBottom: '16px',
-            overflow: 'visible',
-            whiteSpace: 'normal',
-          }}>{project.description}</p>
-        </div>
-        <div style={{ marginTop: 'auto', paddingTop: '16px' }}>
-          {renderLinks()}
+      <div className="depth-project-copy">
+        <p className="depth-eyebrow">{project.category}</p>
+        <h3>{project.title}</h3>
+        <p className="depth-project-description">{project.description}</p>
+        <div className="depth-project-links">
+          {(project.links || (project.link ? [{ label: 'View project', url: project.link }] : [])).map(link => (
+            link.url.startsWith('/')
+              ? <Link key={link.url} to={link.url}>{link.label}<ArrowRight size={15} aria-hidden="true" /></Link>
+              : <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}<ArrowUpRight size={15} aria-hidden="true" /></a>
+          ))}
         </div>
       </div>
-    </motion.div>
+    </article>
   );
 };
+
 
 export default ProjectCard;
