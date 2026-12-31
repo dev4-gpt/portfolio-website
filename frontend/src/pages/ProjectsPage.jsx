@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useState, useRef, useMemo } from 'react';
-import ProjectFilterBar from '../components/projects/ProjectFilterBar';
 import ProjectCard from '../components/projects/ProjectCard';
 import ParallaxBackground from '../components/projects/ParallaxBackground';
 
@@ -134,7 +133,6 @@ const ProjectsPage = () => {
   
   // Create different parallax speeds for depth
   const y1 = useTransform(scrollYProgress, [0, 1], [0, -100]);
-  const y2 = useTransform(scrollYProgress, [0, 1], [0, -50]);
   const y3 = useTransform(scrollYProgress, [0, 1], [0, 100]);
 
   const filteredProjects = useMemo(() => {
@@ -143,10 +141,6 @@ const ProjectsPage = () => {
       : projects.filter(p => p.tags.includes(activeFilter));
   }, [activeFilter]);
 
-  const getParallaxSpeed = (index) => {
-    const speeds = [y1, y2, y3];
-    return speeds[index % 3];
-  };
 
   return (
     <div className="projects-page" style={{ paddingTop: '120px' }} ref={containerRef}>
@@ -161,7 +155,7 @@ const ProjectsPage = () => {
           style={{ position: 'relative', zIndex: 1 }}
         >
           <div className="section-header">
-            <h1 className="section-title" style={{ fontSize: 'clamp(48px, 8vw, 80px)' }}>All Projects</h1>
+            <h1 className="section-title" style={{ fontSize: 'clamp(48px, 8vw, 80px)' }}>Project archive</h1>
             <p className="section-subtitle">
               A collection of work spanning AI research, automation, and creative applications
             </p>
@@ -172,6 +166,7 @@ const ProjectsPage = () => {
               <button
                 key={filter}
                 onClick={() => setActiveFilter(filter)}
+                aria-pressed={activeFilter === filter}
                 style={{
                   padding: '10px 24px',
                   background: activeFilter === filter ? '#C9A96E' : 'rgba(26, 24, 20, 0.6)',
@@ -195,14 +190,12 @@ const ProjectsPage = () => {
             gap: '40px', 
             position: 'relative', 
             zIndex: 1,
-            alignItems: 'start',
+            alignItems: 'stretch',
           }}>
-            {filteredProjects.map((project, index) => (
+            {filteredProjects.map((project) => (
               <ProjectCard 
                 key={project.title}
                 project={project}
-                index={index}
-                parallaxY={getParallaxSpeed(index)}
               />
             ))}
           </div>
