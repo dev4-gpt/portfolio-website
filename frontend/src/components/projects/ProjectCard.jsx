@@ -21,6 +21,7 @@ const ProjectCard = ({ project, flagship = false }) => {
       <div className="depth-project-copy">
         <p className="depth-eyebrow">{project.category}</p>
         <h3>{project.title}</h3>
+        {project.vertical && <Link className="depth-project-vertical" to="/veloce">{project.vertical}</Link>}
         <p className="depth-project-description">{project.description}</p>
         <div className="depth-project-links">
           {(project.links || (project.link ? [{ label: 'View project', url: project.link }] : [])).map(link => (

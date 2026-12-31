@@ -139,3 +139,5 @@ html { scroll-padding-top: 100px; }
 .career-what ul { margin: 0; padding-left: 18px; color: var(--depth-muted); line-height: 1.75; max-width: 70ch; }
 .career-what a { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--depth-accent); font-weight: 650; font-size: 14px; }
 @media (max-width: 760px) { .career-item { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+.depth-project-vertical { display: inline-block; margin: -6px 0 16px; padding: 4px 10px; border: 1px solid var(--depth-line); border-radius: 999px; color: var(--depth-accent); font-size: 12px; font-weight: 700; text-decoration: none; }
+.depth-project-vertical:hover { border-color: var(--depth-accent); }

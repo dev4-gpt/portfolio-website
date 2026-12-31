@@ -31,7 +31,8 @@ export const selectedProjects = [
     "tags": [
       "Research",
       "AI Engineering"
-    ]
+    ],
+    "vertical": "Basis for Veloce Govern"
   },
   {
     "title": "TokenForge",
@@ -51,7 +52,8 @@ export const selectedProjects = [
         "label": "Demo video",
         "url": "https://www.youtube.com/watch?v=2ZHimN2vUzo"
       }
-    ]
+    ],
+    "vertical": "Veloce Forge"
   },
   {
     "title": "DispatchIQ",
@@ -68,7 +70,8 @@ export const selectedProjects = [
         "label": "Code and evaluation results",
         "url": "https://github.com/dev4-gpt/DispatchIQ"
       }
-    ]
+    ],
+    "vertical": "Veloce Forge"
   },
   {
     "title": "ResearchOS",
@@ -89,7 +92,8 @@ export const selectedProjects = [
         "label": "Veloce Research OS",
         "url": "https://github.com/dev4-gpt/veloce-research-os"
       }
-    ]
+    ],
+    "vertical": "Veloce Research"
   },
   {
     "title": "AtelierOS",
@@ -106,7 +110,8 @@ export const selectedProjects = [
         "label": "Code",
         "url": "https://github.com/dev4-gpt/OpenArchai"
       }
-    ]
+    ],
+    "vertical": "Veloce Atelier"
   },
   {
     "title": "StratosGTM",
@@ -126,7 +131,8 @@ export const selectedProjects = [
         "label": "Code",
         "url": "https://github.com/dev4-gpt/VoiceAI"
       }
-    ]
+    ],
+    "vertical": "Veloce Growth"
   },
   {
     "title": "MarketMind",
@@ -142,7 +148,8 @@ export const selectedProjects = [
         "label": "Code",
         "url": "https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst"
       }
-    ]
+    ],
+    "vertical": "Veloce Research"
   },
   {
     "title": "Aetheris Spatial",
@@ -158,7 +165,8 @@ export const selectedProjects = [
         "label": "Project demo",
         "url": "https://aetheris-spatial.vercel.app"
       }
-    ]
+    ],
+    "vertical": "Veloce Aetheris"
   },
   {
     "title": "Veloce Forge",
@@ -169,6 +177,7 @@ export const selectedProjects = [
       "AI Engineering",
       "Research",
       "Automation"
-    ]
+    ],
+    "vertical": "Veloce Forge"
   }
 ];
