@@ -52,7 +52,7 @@ const AboutPage = () => {
         <h2 className="section-title">Education</h2>
         <div className="education-list">
           <article><h3>Pennsylvania State University</h3><p>M.S. in Artificial Intelligence · December 2026</p></article>
-          <article><h3>New York University</h3><p>M.S. in Computer Engineering · August 2025</p></article>
+          <article><h3>New York University</h3><p>M.S. Computer Engineering program, transferred to Penn State · 2024 to 2025</p></article>
           <article><h3>Manipal Institute of Technology</h3><p>B.Tech. Mechatronics Engineering, minor in Data Science · July 2024</p></article>
         </div>
       </section>
