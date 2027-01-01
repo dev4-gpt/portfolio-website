@@ -52,8 +52,8 @@ export const selectedProjects = [
   },
   {
     "title": "TokenForge",
-    "category": "LLM Systems / Evaluation",
-    "description": "Six agents propose C kernel optimizations; an independent harness validates generated text and benchmarks throughput. Achieved 7.95× speedup vs. stock -O3 on unseen stories110M on Apple M3 Pro, with identical generated text on tested prompts.",
+    "category": "Winner · Best Use of MongoDB · c0mpiled-15 Hackathon",
+    "description": "Won Best Use of MongoDB at the c0mpiled-15 hackathon at Penn State. Six agents propose C kernel optimizations; an independent harness validates generated text and benchmarks throughput. Achieved 7.95× speedup vs. stock -O3 on unseen stories110M on Apple M3 Pro, with identical generated text on tested prompts.",
     "image": "/diagrams/tokenforge.svg",
     "tags": [
       "AI Engineering",
@@ -67,6 +67,10 @@ export const selectedProjects = [
       {
         "label": "Article on Substack (subscribers)",
         "url": "https://aryamandev.substack.com/p/i-let-six-ai-agents-rewrite-an-llms"
+      },
+      {
+        "label": "Award announcement",
+        "url": "https://lnkd.in/p/eu57HH2E"
       },
       {
         "label": "Code and benchmark evidence",
