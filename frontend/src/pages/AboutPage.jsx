@@ -10,7 +10,7 @@ const timeline = careerExperience;
 const techStack = [
   'Python', 'PyTorch', 'TensorFlow', 'LangChain', 'FAISS', 'Docker', 'FastAPI',
   'n8n', 'OpenCV', 'HuggingFace', 'AWS', 'GCP', 'Streamlit', 'NumPy', 'Pandas',
-  'Matplotlib', 'Scikit-learn', 'Statistics', 'Probability', 'Machine Learning',
+  'Matplotlib', 'Scikit-learn', 'TypeScript', 'C/C++', 'LangGraph', 'MCP', 'Next.js', 'React', 'MongoDB Atlas', 'Ollama', 'Statistics', 'Probability', 'Machine Learning',
 ];
 
 const process = [
