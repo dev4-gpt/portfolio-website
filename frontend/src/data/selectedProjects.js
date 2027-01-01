@@ -10,6 +10,22 @@ export const selectedProjects = [
     ],
     "links": [
       {
+        "label": "Article on Medium",
+        "url": "https://medium.com/@aryamandev.college/how-veloce-agenticos-is-put-together-5515703a0963"
+      },
+      {
+        "label": "Article on Substack (subscribers)",
+        "url": "https://aryamandev.substack.com/p/how-veloce-agenticos-is-put-together"
+      },
+      {
+        "label": "Earlier write-up on Medium",
+        "url": "https://medium.com/@aryamandev.college/agenticos-v1-a-local-first-command-center-for-agents-memory-content-research-work-and-more-095eec255d17"
+      },
+      {
+        "label": "Earlier write-up on Substack",
+        "url": "https://aryamandev.substack.com/p/what-if-all-your-ai-tools-had-one"
+      },
+      {
         "label": "Read the case study",
         "url": "/veloce"
       },
@@ -45,6 +61,14 @@ export const selectedProjects = [
     ],
     "links": [
       {
+        "label": "Article on Medium",
+        "url": "https://medium.com/@aryamandev.college/i-let-six-ai-agents-rewrite-an-llms-slowest-function-30bc5aae73f7"
+      },
+      {
+        "label": "Article on Substack (subscribers)",
+        "url": "https://aryamandev.substack.com/p/i-let-six-ai-agents-rewrite-an-llms"
+      },
+      {
         "label": "Code and benchmark evidence",
         "url": "https://github.com/dev4-gpt/tokenforge"
       },
@@ -66,6 +90,14 @@ export const selectedProjects = [
       "Research"
     ],
     "links": [
+      {
+        "label": "Article on Medium",
+        "url": "https://medium.com/@aryamandev.college/the-ai-proposes-plain-code-decides-eca794e31c29"
+      },
+      {
+        "label": "Article on Substack (subscribers)",
+        "url": "https://aryamandev.substack.com/p/the-ai-proposes-plain-code-decides"
+      },
       {
         "label": "Code and evaluation results",
         "url": "https://github.com/dev4-gpt/DispatchIQ"
@@ -144,6 +176,14 @@ export const selectedProjects = [
       "Automation"
     ],
     "links": [
+      {
+        "label": "Article on Medium",
+        "url": "https://medium.com/@aryamandev.college/building-a-real-time-multi-agent-financial-analyst-with-langgraph-and-llama-3-92591f7525ca"
+      },
+      {
+        "label": "Article on Substack",
+        "url": "https://aryamandev.substack.com/p/democratizing-alpha-why-parallel"
+      },
       {
         "label": "Code",
         "url": "https://github.com/dev4-gpt/MultiAgent-stock-crypto-analyst"
