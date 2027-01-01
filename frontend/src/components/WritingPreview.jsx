@@ -2,25 +2,10 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import WritingCard from './WritingCard';
+import { writings } from '../data/writings';
 
-const writings = [
-  {
-    title: 'Democratizing Alpha: Why Parallel Multi-Agent Systems are the Future of Open-Source Finance',
-    platform: 'Substack',
-    date: 'May 2026',
-    excerpt: 'Why combining LangGraph\'s fan-out architecture with Groq\'s Llama-3.3 is rendering sequential AI chains obsolete...',
-    image: '/diagrams/marketmind.svg',
-    url: 'https://open.substack.com/pub/aryamandev/p/democratizing-alpha-why-parallel?r=q7npe&utm_campaign=post-expanded-share&utm_medium=post%20viewer',
-  },
-  {
-    title: 'How I Built an AI-Powered Job Application Machine and Saved 30 Hours Per Week',
-    platform: 'Medium',
-    date: 'Apr 2026',
-    excerpt: 'End-to-end n8n automation pipeline that screens 847 jobs and filters 72% automatically...',
-    image: '/diagrams/job-automation.svg',
-    url: 'https://medium.com/@aryamandev.college/how-i-built-an-ai-powered-job-application-machine-and-saved-30-hours-per-week-1db7021e56c2',
-  },
-];
+const previews = ['marketmind', 'jobs'].map((id) => writings.find((w) => w.id === id));
 
 const WritingPreview = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
@@ -41,30 +26,8 @@ const WritingPreview = () => {
         </div>
 
         <div className="writing-grid">
-          {writings.map((writing, index) => (
-            <motion.a
-              key={writing.url}
-              href={writing.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="writing-card"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-            >
-              <div className="writing-image">
-                <img src={writing.image} alt={writing.title} />
-              </div>
-              <div className="writing-content">
-                <div className="writing-meta">
-                  <span className="platform-badge">{writing.platform}</span>
-                  <span className="writing-date">{writing.date}</span>
-                </div>
-                <h3 className="writing-title">{writing.title}</h3>
-                <p className="writing-excerpt">{writing.excerpt}</p>
-              </div>
-            </motion.a>
+          {previews.map((writing, index) => (
+            <WritingCard key={writing.id} writing={writing} delay={index * 0.1} />
           ))}
         </div>
 
