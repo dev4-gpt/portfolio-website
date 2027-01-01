@@ -98,7 +98,7 @@ const careerExperience = [
     "context": "Organisations get many ideas for using AI, with no consistent way to judge the risk. For Bradford White, the capstone set out how a use case should be proposed, scored, approved and then watched.",
     "achievements": [
       "Developed an AI risk and governance framework covering model risk management and responsible deployment.",
-      "Team prototyped the framework as a working application: a person proposes an idea and an advisor helps develop it into a use case.",
+      "Prototyped the framework as a working application: a person proposes an idea and an advisor helps develop it into a use case.",
       "Fixed, readable rules rather than a model score each case into four risk tiers, so a decision can be explained and checked.",
       "A review panel decides, executives also decide critical cases, and approved work goes through a pilot into monitored production, with an audit log of every step.",
       "Moved a single-page browser wireframe to a Python rules engine, API and React app with optional Microsoft sign-in, with automated tests checking that behaviour matched the original."

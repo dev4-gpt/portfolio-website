@@ -41,7 +41,7 @@ export const selectedProjects = [
   },
   {
     "title": "AI Use, Risk and Assurance platform",
-    "category": "Team capstone · Bradford White · Penn State",
+    "category": "Capstone · Bradford White · Penn State",
     "description": "A governance workflow for proposing, reviewing and monitoring AI use cases. Submissions are scored into four risk tiers by fixed rules, not by a model. A review panel decides, executives also decide critical cases, and approved work goes through a pilot into monitored production, with an audit log. Built from a browser wireframe into a React app with a Python engine, with support for Azure and Microsoft sign-in.",
     "image": "/diagrams/ai-assurance.svg",
     "tags": [
