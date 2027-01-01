@@ -10,7 +10,7 @@ const XIcon = () => <span style={{ fontSize: '20px', fontWeight: 'bold' }}>𝕏<
 const openTo = [
   ['Looking for', 'Applied AI engineering and AI product roles'],
   ['I build', 'Agentic systems, applied AI products and dependable ML workflows'],
-  ['Studied', 'M.S. in Artificial Intelligence, Penn State\nM.S. in Computer Engineering, NYU\nB.Tech. in Mechatronics, minor in Data Science, Manipal'],
+  ['Studied', 'M.S. in Artificial Intelligence, Penn State\nComputer Engineering coursework, NYU (transferred)\nB.Tech. in Mechatronics, minor in Data Science, Manipal'],
   ['Based in', 'Philadelphia, PA'],
 ];
 
